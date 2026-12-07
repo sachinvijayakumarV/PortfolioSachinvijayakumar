@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: sachin-portfolio
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: AI_GATEWAY_API_KEY
+        sync: false
+      - key: NODE_VERSION
+        value: 20
