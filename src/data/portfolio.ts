@@ -268,7 +268,7 @@ export const projects: Project[] = [
   {
     id: 'freelance-logistics',
     title: 'Client Logistics App',
-    year: '2025',
+    year: '2026',
     genre: 'Mobile ? Logistics ? Real-time',
     logline: 'Freelance client logistics application covering shipment tracking and rider coordination.',
     stack: ['Flutter', 'Dart', 'Firebase Auth', 'Firestore', 'REST APIs'],
@@ -289,7 +289,7 @@ export const projects: Project[] = [
   {
     id: 'freelance-field-service',
     title: 'Client Field Service App',
-    year: '2025',
+    year: '2026',
     genre: 'Mobile ? Field Service',
     logline: 'Freelance client field service application for on-site service workflows.',
     stack: ['Flutter', 'Dart', 'Firebase Auth', 'Firestore', 'REST APIs'],
@@ -306,27 +306,6 @@ export const projects: Project[] = [
     ],
     palette: { from: '#03150f', via: '#0d5a40', to: '#050a08', accent: '#46e3a8' },
     motif: 'shield',
-  },
-  {
-    id: 'freelance-realtime-app',
-    title: 'Client Real-Time App',
-    year: '2025',
-    genre: 'Mobile ? Real-time ? Comms',
-    logline: 'Freelance client real-time application with live data sync and messaging flows.',
-    stack: ['Flutter', 'Dart', 'Firebase Auth', 'Firestore', 'REST APIs'],
-    build: [
-      'Built real-time messaging and live data features for a freelance client application.',
-    ],
-    features: [
-      'Real-time messaging',
-      'Live data sync',
-      'Presence handling',
-    ],
-    metrics: [
-      { value: 'Real-time', label: 'messaging & data sync' },
-    ],
-    palette: { from: '#120822', via: '#3d1a6e', to: '#07060c', accent: '#b98bff' },
-    motif: 'tenants',
   },
 ];
 
