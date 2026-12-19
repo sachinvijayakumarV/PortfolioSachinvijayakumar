@@ -107,6 +107,14 @@ body {
   -webkit-backdrop-filter: blur(14px) saturate(140%);
 }
 
+.hero-chip {
+  background: linear-gradient(180deg, rgba(14, 14, 19, 0.94), rgba(7, 7, 10, 0.88));
+  border: 1px solid rgba(244, 241, 236, 0.24);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(14px) saturate(140%);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+}
+
 .focus-ring:focus-visible,
 button:focus-visible,
 a:focus-visible {

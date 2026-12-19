@@ -194,15 +194,15 @@ function FloatChip({ text, sub, pos, depth, index, mx, my }: { text: string; sub
   const y = useTransform(my, (n: number) => n * depth);
   return (
     <motion.div
-      className={`glass absolute hidden rounded-xl px-4 py-2.5 md:block ${pos}`}
+      className={`hero-chip absolute hidden rounded-xl px-4 py-2.5 md:block ${pos}`}
       style={{ x, y }}
       initial={{ opacity: 0, filter: 'blur(6px)' }}
       animate={{ opacity: 1, filter: 'blur(0px)' }}
       transition={{ duration: 0.9, delay: 1.2 + index * 0.18, ease: EASE }}
     >
       <motion.div animate={{ y: [0, -6, 0] }} transition={{ duration: 5 + index, repeat: Infinity, ease: 'easeInOut' }}>
-        <p className="text-sm font-semibold text-bone">{text}</p>
-        <p className="text-[10px] uppercase tracking-[0.2em] text-mist">{sub}</p>
+        <p className="text-sm font-semibold text-bone drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)]">{text}</p>
+        <p className="text-[10px] uppercase tracking-[0.2em] text-bone/80">{sub}</p>
       </motion.div>
     </motion.div>
   );
